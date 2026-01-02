@@ -1,0 +1,17 @@
+{
+  "name": "@your-username/private-calendar",
+  "version": "1.0.0",
+  "description": "Reusable calendar component",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  }
+}
